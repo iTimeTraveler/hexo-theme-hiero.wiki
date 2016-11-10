@@ -1,5 +1,9 @@
 Welcome to the hexo-theme-hiero wiki!
 
+* [Installation](https://github.com/iTimeTraveler/hexo-theme-hiero/wiki/Installation)
+* [Configuration](https://github.com/iTimeTraveler/hexo-theme-hiero/wiki/Configuration)
+  * [Search](https://github.com/iTimeTraveler/hexo-theme-hiero/wiki/Search)
+* [FAQ](https://github.com/iTimeTraveler/hexo-theme-hiero/wiki/FAQ)
 
 
 If you have any questions about Icarus, you can post it to [Issue Section](https://github.com/iTimeTraveler/hexo-theme-hiero/issues).
