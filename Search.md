@@ -8,7 +8,7 @@ search:
     baidu: false # you need to disable other search engines to use Baidu search, options: true, false
 ```
 
-> Attention: You need to install `hexo-generator-json-content` before using Insight Search.
+> Attention: You need to install **`hexo-generator-json-content`** before using Insight Search.
 
 ```bash
 $ npm install -S hexo-generator-json-content
