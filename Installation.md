@@ -1,9 +1,9 @@
- 1. Get it from GitHub
+## 1. Get it from GitHub
 
  ```shell
  $ git clone https://github.com/iTimeTraveler/hexo-theme-hiero.git themes/hiero
  ```
- 2. Enable
+## 2. Enable
 
  Modify `theme` setting in `_config.yml` to `hiero`.
  ```
@@ -12,7 +12,7 @@
  ## Themes: http://hexo.io/themes/
  theme: hiero
  ```
- 3. Update
+## 3. Update
 
  ```shell
  $ cd themes/hiero
