@@ -1,6 +1,6 @@
 Hiero 使用 [Fancybox] 来提供文章图片预览.
 
-```markdown
+``` markdown
 ![img caption](img url)
 
 {% fancybox img_url [img_thumbnail] [img_caption] %}
