@@ -1,4 +1,4 @@
 大家可以随便编辑此页啊，如果你使用了Hiero主题，别犹豫！就直接在下方添上自己的博客地址吧~
 
-- [Z4HD'S Blog](http://blog.z4hd.cf/)
-- [睡沙发的沙皮狗的沙发](http://leostones.cn/)
+- Z4HD'S Blog - http://blog.z4hd.cf/
+- 睡沙发的沙皮狗的沙发 - http://leostones.cn/
