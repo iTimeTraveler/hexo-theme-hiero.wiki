@@ -2,3 +2,8 @@
 
 - Z4HD'S Blog - http://blog.z4hd.cf/
 - 睡沙发的沙皮狗的沙发 - http://leostones.cn/
+
+<!--
+建议的格式：
+- YourSiteName - http://YourSitelink.fake/
+-->
