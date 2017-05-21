@@ -6,7 +6,9 @@ Hiero 使用 [Fancybox] 来提供文章图片预览.
 {% fancybox img_url [img_thumbnail] [img_caption] %}
 ```
 
-### 文章图片预览
+或者
+
+## 文章图片预览
 修改要添加预览图片的Post的Front-matter
 ``` yaml
 ---
