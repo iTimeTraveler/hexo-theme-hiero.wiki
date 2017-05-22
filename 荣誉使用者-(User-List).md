@@ -4,6 +4,7 @@
 - 睡沙发的沙皮狗的沙发 - http://leostones.cn/
 - csyssec - http://www.csyssec.org/
 - RABBIT - https://xxsxjh.github.io/
+- LVBIN'S BLOG - http://binlv.top
 
 <!--
 建议的格式：
