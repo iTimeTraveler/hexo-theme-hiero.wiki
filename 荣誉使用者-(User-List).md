@@ -8,6 +8,7 @@
 - RABBIT - https://xxsxjh.github.io/
 - LVBIN'S BLOG - http://binlv.top
 - mYmNeo’s Blog - http://mymneo.github.io
+- TANJIN'S BLOG - http://cooik.github.io/
 
 <!--
 建议的格式：
