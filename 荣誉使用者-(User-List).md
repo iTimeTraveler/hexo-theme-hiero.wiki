@@ -9,6 +9,7 @@
 - LVBIN'S BLOG - http://binlv.top
 - mYmNeo’s Blog - http://mymneo.github.io
 - TANJIN'S BLOG - http://cooik.github.io/
+- KIMZ INDEX - http://poyhsiao.giikr.info/
 
 <!--
 建议的格式：
