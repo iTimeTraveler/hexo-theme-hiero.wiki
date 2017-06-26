@@ -10,6 +10,7 @@
 - mYmNeo’s Blog - http://mymneo.github.io
 - TANJIN'S BLOG - http://cooik.github.io/
 - KIMZ INDEX - http://poyhsiao.giikr.info/
+- 风陵渡 - http://wangmurong.org.cn/
 
 <!--
 建议的格式：
