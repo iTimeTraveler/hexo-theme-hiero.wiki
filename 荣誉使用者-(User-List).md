@@ -2,6 +2,7 @@
 
 - 中文站点（Chinese）
 
+- EVA W. - http://www.elvawyf.com/
 - Garbarino.com - http://listas.garbarino.com/blog/
 - Z4HD'S Blog - http://blog.z4hd.cf/
 - INNOTREK - http://xiaming.me/
