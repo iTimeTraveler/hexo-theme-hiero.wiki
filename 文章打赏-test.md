@@ -1,5 +1,5 @@
 ># 重要信息
->该特性并未在Reaease [v1.0](https://github.com/iTimeTraveler/hexo-theme-hiero/releases/tag/v1.0) 中提供。<br />想要尝鲜？clone最新的master分支即可！
+>该特性并未在Release [v1.0](https://github.com/iTimeTraveler/hexo-theme-hiero/releases/tag/v1.0) 中提供。<br />想要尝鲜？clone最新的master分支即可！
 
 本组件可在您的文章底部显示打赏按钮。
 
