@@ -4,7 +4,7 @@
 
 - EVA W. - http://www.elvawyf.com/
 - Garbarino.com - http://listas.garbarino.com/blog/
-- Z4HD'S Blog - http://blog.z4hd.cf/
+- Z4HD'S Blog - https://blog.z4hd.cf/
 - INNOTREK - http://xiaming.me/
 - 睡沙发的沙皮狗的沙发 - http://leostones.cn/
 - csyssec - http://www.csyssec.org/
