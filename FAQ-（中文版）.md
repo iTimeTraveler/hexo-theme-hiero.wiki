@@ -21,3 +21,6 @@
 1. 在`about`文件夹中新建`index.md`
 1. 在`index.md`的Front-matter中设置`layout: about`，title自便。
 1. 按照正常博文的格式书写你自己（谢绝自我出道）
+
+## 如何添加表格？
+请参考教程：[单元格和表头](http://xianbai.me/learn-md/article/extension/table.html)
